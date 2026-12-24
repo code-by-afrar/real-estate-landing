@@ -59,18 +59,40 @@ export default function Page() {
         </div>
       </header>
 
-      <section className="mx-auto max-w-6xl px-5 py-20 text-center sm:py-28">
-        <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-amber-400">For UAE Real Estate Agencies</p>
-        <h1 className="mx-auto max-w-3xl text-4xl font-bold leading-tight sm:text-6xl">Your listings. Your leads. One system.</h1>
-        <p className="mx-auto mt-6 max-w-2xl text-lg text-neutral-300">
-          I build real-estate websites for UAE agencies with a listings admin panel, CRM integration,
-          and instant WhatsApp lead alerts — delivered in 7 days, at a fixed price.
-        </p>
-        <div className="mt-10 flex flex-wrap justify-center gap-4">
-          <WaButton href={mainWa}>WhatsApp Me</WaButton>
-          <a href="#pricing" className="inline-flex items-center rounded-full border border-white/25 px-6 py-3 font-semibold transition hover:border-amber-400 hover:text-amber-300">See Pricing</a>
+      <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 sm:py-24 lg:grid-cols-2">
+        <div>
+          <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-amber-400">For UAE Real Estate Agencies</p>
+          <h1 className="text-4xl font-bold leading-tight sm:text-6xl">Your listings. Your leads. One system.</h1>
+          <p className="mt-6 max-w-xl text-lg text-neutral-300">
+            I build real-estate websites for UAE agencies with a listings admin panel, CRM integration,
+            and instant WhatsApp lead alerts — delivered in 7 days, at a fixed price.
+          </p>
+          <div className="mt-10 flex flex-wrap gap-4">
+            <WaButton href={mainWa}>WhatsApp Me</WaButton>
+            <a href="#pricing" className="inline-flex items-center rounded-full border border-white/25 px-6 py-3 font-semibold transition hover:border-amber-400 hover:text-amber-300">See Pricing</a>
+          </div>
+          <p className="mt-8 text-sm text-neutral-400">Based in Dubai · Fixed price, no hourly billing · You own everything</p>
         </div>
-        <p className="mt-8 text-sm text-neutral-400">Based in Dubai · Fixed price, no hourly billing · You own everything</p>
+        <div className="relative mx-auto w-full max-w-md">
+          <div className="rounded-3xl border border-white/10 bg-neutral-900 p-5 shadow-2xl">
+            <div className="flex items-center gap-2 border-b border-white/10 pb-4">
+              <span className="h-3 w-3 rounded-full bg-red-400" /><span className="h-3 w-3 rounded-full bg-amber-400" /><span className="h-3 w-3 rounded-full bg-emerald-400" />
+              <span className="ml-3 text-sm text-neutral-400">youragency.ae</span>
+            </div>
+            <div className="space-y-4 pt-5">
+              {[["Marina 2BR Apartment","AED 1,850,000","Dubai Marina"],["JVC Studio","AED 620,000","Jumeirah Village Circle"],["Business Bay 1BR","AED 1,150,000","Business Bay"]].map(([title,price,area])=>(
+                <div key={title} className="flex items-center justify-between rounded-2xl border border-white/10 bg-neutral-950 p-4">
+                  <div><p className="font-semibold">{title}</p><p className="text-sm text-neutral-400">{area}</p></div>
+                  <p className="font-bold text-amber-300">{price}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+          <div className="absolute -bottom-6 -left-2 w-72 rounded-2xl border border-emerald-400/40 bg-neutral-900 p-4 shadow-2xl sm:-left-8">
+            <p className="text-xs font-bold uppercase tracking-wide text-emerald-400">WhatsApp · New Lead</p>
+            <p className="mt-1 text-sm text-neutral-200">Ahmed (+971 50 ••• ••••) enquired about <span className="font-semibold">Marina 2BR — AED 1.85M</span>. Reply now.</p>
+          </div>
+        </div>
       </section>
 
       <section className="border-y border-white/10 bg-neutral-900/50">
@@ -117,6 +139,7 @@ export default function Page() {
             flowing straight into their CRM. I built it in Next.js with a custom project-listing admin panel
             and BitrixCRM integration — delivered in 7 days.
           </p>
+          <div className="mt-8 flex h-48 items-center justify-center rounded-3xl border border-dashed border-white/20 bg-neutral-950 text-neutral-500">LuxSquare Properties — project screenshot</div>
           <a href="https://codebyafrar.com" target="_blank" rel="noreferrer" className="mt-6 inline-block font-semibold text-amber-300 hover:text-amber-200">More of my work → codebyafrar.com</a>
         </div>
       </section>
@@ -159,6 +182,7 @@ export default function Page() {
       <footer className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-4 px-5 py-8 text-sm text-neutral-400">
         <span>Muhamed Afrar — Full-stack developer, Dubai</span>
         <span className="flex gap-5">
+          <div className="mt-8 flex h-48 items-center justify-center rounded-3xl border border-dashed border-white/20 bg-neutral-950 text-neutral-500">LuxSquare Properties — project screenshot</div>
           <a href="https://codebyafrar.com" target="_blank" rel="noreferrer" className="hover:text-amber-300">Portfolio</a>
           <a href="https://instagram.com/codebyafrar" target="_blank" rel="noreferrer" className="hover:text-amber-300">Instagram</a>
           <a href={mainWa} target="_blank" rel="noreferrer" className="hover:text-amber-300">WhatsApp</a>
